@@ -153,4 +153,5 @@ Both algorithms use an adjacency-list representation. The visited array and trav
 
 ## 11. Author
 
-Add your name and course details here before submission.
+Dennis Kipkoech
+CIT-227-042/2025
